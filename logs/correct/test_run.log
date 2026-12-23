@@ -1,0 +1,64 @@
+------------------------------------------------------------
+sbpipe test suite - variant: correct - 2026-12-23 07:32:25 UTC
+------------------------------------------------------------
+kernel   : 5.15.163-edu (x86_64)
+host     : uetsys
+cpus     : 2
+module   : /home/student/sbpipe.ko
+stress   : 60s
+run id   : 1798011144
+
+[TC01-TC02-TC04-TC07-TC10-TC13] Co ban: doc lap, FIFO, EOF, nonblock read, EFAULT, poll, lseek
+crw-rw---- 1 student student 248, 0 Dec 23 07:32 /dev/sbpipe0
+crw-rw---- 1 student student 248, 1 Dec 23 07:32 /dev/sbpipe1
+248:0
+248:1
+[OK] TC13: lseek -> ESPIPE
+[OK] TC11: poll empty -> POLLOUT
+[OK] TC07: O_NONBLOCK read -> EAGAIN
+[OK] TC01: independent devices
+[OK] TC12: poll data -> POLLIN
+[OK] TC02/TC10: FIFO & EFAULT keep buffer intact
+[OK] TC04: EOF when buffer empty & no writer
+=== ALL BASIC TESTS PASS ===
+  [OK] TC01-TC02-TC04-TC07-TC10-TC13 passed
+
+[TC03] read() khi rong va con writer phai ngu cho du lieu
+  data='WAKEUP' elapsed=2s
+  [OK] TC03 passed
+
+[TC05] write() khi buffer day phai ngu cho reader giai phong cho
+  write1=64 write2=10 blocked=2.02s tail=b'BBBBBBBBBB'
+  [OK] TC05 passed
+
+[TC08] write() voi O_NONBLOCK khi day tra EAGAIN
+  fill=64, write_full errno=11 (EAGAIN)
+  [OK] TC08 passed
+
+[TC09] read() dang ngu nhan SIGINT phai bi ngat
+  read interrupted by SIGALRM after 1.00s (EINTR/-ERESTARTSYS)
+  [OK] TC09 passed
+
+[TC14] rmmod bi tu choi khi con file descriptor mo
+rmmod: ERROR: Module sbpipe is in use
+  [OK] TC14 passed
+
+[TC06-TC16-TC17] Stress test 4W+4R (60s), atomic 64B, checksum & bitmap
+=== SBPIPE CONCURRENT STRESS TEST ===
+config: writers=4 readers=4 msg_size=64 duration=60s
+elapsed=60.01s throughput=33156 msg/s (2.02 MB/s)
+sent=1989713 recv=1989713 (w0=446220 w1=517153 w2=496567 w3=529773)
+errors: torn=0 corrupt=0 dup=0 missing=0 sys=0
+RESULT: PASS
+  [OK] TC06-TC16-TC17 passed
+
+[TC15] rmmod sach se sau khi dong het file
+  [OK] TC15 passed
+
+[DMESG] Kiem tra oops/BUG/WARNING/Call Trace
+  [OK] dmesg sach (0 oops/BUG/WARNING)
+
+------------------------------------------------------------
+SUMMARY: ALL PASS
+Logs saved to: /home/student/logs/correct/{test_run.log,dmesg_suite.log,dmesg.log}
+------------------------------------------------------------

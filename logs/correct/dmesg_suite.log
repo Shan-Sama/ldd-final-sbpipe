@@ -1,0 +1,77 @@
+[70467.219448] sbpipe-test[1798011144]: [TC01-TC02-TC04-TC07-TC10-TC13] begin
+[70467.340376] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70467.340646] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70467.510893] sbpipe: opened minor=0
+[70467.510893] sbpipe: opened minor=1
+[70467.513399] sbpipe: released minor=0
+[70467.513575] sbpipe: opened minor=0
+[70467.513669] sbpipe: released minor=0
+[70467.513690] sbpipe: released minor=1
+[70467.563748] sbpipe-test[1798011144]: [TC01-TC02-TC04-TC07-TC10-TC13] end (rc=0)
+[70467.625249] sbpipe-test[1798011144]: [TC03] begin
+[70467.685623] sbpipe: unregistered 2 device(s)
+[70467.753506] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70467.753732] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70467.929280] sbpipe: opened minor=0
+[70467.937849] sbpipe: opened minor=0
+[70469.941397] sbpipe: released minor=0
+[70469.941606] sbpipe: released minor=0
+[70470.000042] sbpipe-test[1798011144]: [TC03] end (rc=0)
+[70470.058560] sbpipe-test[1798011144]: [TC05] begin
+[70470.119081] sbpipe: unregistered 2 device(s)
+[70470.192150] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70470.192384] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70470.549911] sbpipe: opened minor=0
+[70472.569095] sbpipe: opened minor=0
+[70472.571667] sbpipe: released minor=0
+[70472.573451] sbpipe: released minor=0
+[70472.581402] sbpipe: opened minor=0
+[70472.581436] sbpipe: released minor=0
+[70472.692072] sbpipe-test[1798011144]: [TC05] end (rc=0)
+[70472.757049] sbpipe-test[1798011144]: [TC08] begin
+[70472.850017] sbpipe: unregistered 2 device(s)
+[70472.924764] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70472.925143] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70473.154200] sbpipe: opened minor=0
+[70473.154446] sbpipe: released minor=0
+[70473.216441] sbpipe-test[1798011144]: [TC08] end (rc=0)
+[70473.274441] sbpipe-test[1798011144]: [TC09] begin
+[70473.332006] sbpipe: unregistered 2 device(s)
+[70473.403856] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70473.404363] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70473.695773] sbpipe: opened minor=0
+[70473.695876] sbpipe: opened minor=0
+[70474.698627] sbpipe: released minor=0
+[70474.698729] sbpipe: released minor=0
+[70474.767670] sbpipe-test[1798011144]: [TC09] end (rc=0)
+[70474.840493] sbpipe-test[1798011144]: [TC14] begin
+[70474.909570] sbpipe: unregistered 2 device(s)
+[70474.980159] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70474.980351] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70475.138378] sbpipe: opened minor=0
+[70475.219210] sbpipe: released minor=0
+[70475.283318] sbpipe-test[1798011144]: [TC14] end (rc=0)
+[70475.364708] sbpipe-test[1798011144]: [TC06-TC16-TC17] begin
+[70475.459155] sbpipe: unregistered 2 device(s)
+[70475.554760] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=4096)
+[70475.554807] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=4096)
+[70475.709843] sbpipe: opened minor=0
+[70475.710156] sbpipe: released minor=0
+[70475.710456] sbpipe: opened minor=0
+[70475.711798] sbpipe: opened minor=0
+[70475.711798] sbpipe: released minor=0
+[70475.711798] sbpipe: opened minor=0
+[70475.714121] sbpipe: opened minor=0
+[70475.714309] sbpipe: opened minor=0
+[70475.714704] sbpipe: released minor=0
+[70475.714752] sbpipe: opened minor=0
+[70475.717602] sbpipe: opened minor=0
+[70535.714522] sbpipe: released minor=0
+[70535.714878] sbpipe: released minor=0
+[70535.715148] sbpipe: released minor=0
+[70535.715292] sbpipe: released minor=0
+[70535.717279] sbpipe: released minor=0
+[70535.774775] sbpipe-test[1798011144]: [TC06-TC16-TC17] end (rc=0)
+[70535.836910] sbpipe-test[1798011144]: [TC15] begin
+[70535.892483] sbpipe: unregistered 2 device(s)
+[70535.989053] sbpipe-test[1798011144]: [TC15] end (rc=0)
