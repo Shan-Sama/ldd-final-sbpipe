@@ -1,0 +1,863 @@
+[    0.000000] Linux version 5.15.163-edu (administrator@DESKTOP-VSH5EME) (gcc-14 (Ubuntu 14.3.0-14ubuntu1) 14.3.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #1 SMP Wed Sep 23 18:17:58 +07 2026
+[    0.000000] Command line: root=/dev/vda rw console=ttyS0
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000003ffdcfff] usable
+[    0.000000] BIOS-e820: [mem 0x000000003ffdd000-0x000000003fffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x000000fd00000000-0x000000ffffffffff] reserved
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] SMBIOS 2.8 present.
+[    0.000000] DMI: QEMU Standard PC (i440FX + PIIX, 1996), BIOS rel-1.17.0-0-gb52ca86e094d-prebuilt.qemu.org 04/01/2014
+[    0.000000] tsc: Fast TSC calibration using PIT
+[    0.000000] tsc: Detected 3792.604 MHz processor
+[    0.008103] e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+[    0.008360] e820: remove [mem 0x000a0000-0x000fffff] usable
+[    0.008562] last_pfn = 0x3ffdd max_arch_pfn = 0x400000000
+[    0.009423] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[    0.026705] found SMP MP-table at [mem 0x000f54b0-0x000f54bf]
+[    0.032438] ACPI: Early table checksum verification disabled
+[    0.032955] ACPI: RSDP 0x00000000000F52D0 000014 (v00 BOCHS )
+[    0.033251] ACPI: RSDT 0x000000003FFE238A 000034 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.033885] ACPI: FACP 0x000000003FFE2236 000074 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.034477] ACPI: DSDT 0x000000003FFE0040 0021F6 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.034549] ACPI: FACS 0x000000003FFE0000 000040
+[    0.034607] ACPI: APIC 0x000000003FFE22AA 000080 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.034627] ACPI: HPET 0x000000003FFE232A 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.034646] ACPI: WAET 0x000000003FFE2362 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.034722] ACPI: Reserving FACP table memory at [mem 0x3ffe2236-0x3ffe22a9]
+[    0.034777] ACPI: Reserving DSDT table memory at [mem 0x3ffe0040-0x3ffe2235]
+[    0.034785] ACPI: Reserving FACS table memory at [mem 0x3ffe0000-0x3ffe003f]
+[    0.034792] ACPI: Reserving APIC table memory at [mem 0x3ffe22aa-0x3ffe2329]
+[    0.034798] ACPI: Reserving HPET table memory at [mem 0x3ffe232a-0x3ffe2361]
+[    0.034804] ACPI: Reserving WAET table memory at [mem 0x3ffe2362-0x3ffe2389]
+[    0.037102] No NUMA configuration found
+[    0.037159] Faking a node at [mem 0x0000000000000000-0x000000003ffdcfff]
+[    0.037890] NODE_DATA(0) allocated [mem 0x3ffd9000-0x3ffdcfff]
+[    0.040249] Zone ranges:
+[    0.040302]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[    0.040390]   DMA32    [mem 0x0000000001000000-0x000000003ffdcfff]
+[    0.040404]   Normal   empty
+[    0.040424] Movable zone start for each node
+[    0.040455] Early memory node ranges
+[    0.040486]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[    0.040649]   node   0: [mem 0x0000000000100000-0x000000003ffdcfff]
+[    0.040880] Initmem setup node 0 [mem 0x0000000000001000-0x000000003ffdcfff]
+[    0.041786] On node 0, zone DMA: 1 pages in unavailable ranges
+[    0.042121] On node 0, zone DMA: 97 pages in unavailable ranges
+[    0.069643] On node 0, zone DMA32: 35 pages in unavailable ranges
+[    0.070382] ACPI: PM-Timer IO Port: 0x608
+[    0.071205] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+[    0.071767] IOAPIC[0]: apic_id 0, version 32, address 0xfec00000, GSI 0-23
+[    0.071919] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[    0.072156] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+[    0.072202] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[    0.072364] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+[    0.072389] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+[    0.072628] ACPI: Using ACPI (MADT) for SMP configuration information
+[    0.072721] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+[    0.073170] smpboot: Allowing 2 CPUs, 0 hotplug CPUs
+[    0.074555] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+[    0.074672] PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x0009ffff]
+[    0.074711] PM: hibernation: Registered nosave memory: [mem 0x000a0000-0x000effff]
+[    0.074726] PM: hibernation: Registered nosave memory: [mem 0x000f0000-0x000fffff]
+[    0.074888] [mem 0x40000000-0xfffbffff] available for PCI devices
+[    0.075554] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+[    0.087844] setup_percpu: NR_CPUS:64 nr_cpumask_bits:64 nr_cpu_ids:2 nr_node_ids:1
+[    0.092336] percpu: Embedded 52 pages/cpu s174552 r8192 d30248 u1048576
+[    0.093511] pcpu-alloc: s174552 r8192 d30248 u1048576 alloc=1*2097152
+[    0.093982] pcpu-alloc: [0] 0 1 
+[    0.099894] Built 1 zonelists, mobility grouping on.  Total pages: 257757
+[    0.099973] Policy zone: DMA32
+[    0.100568] Kernel command line: root=/dev/vda rw console=ttyS0
+[    0.103405] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.104314] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.108151] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.122426] Memory: 991820K/1048044K available (16396K kernel code, 2594K rwdata, 4912K rodata, 1492K init, 3220K bss, 55964K reserved, 0K cma-reserved)
+[    0.130775] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.144236] rcu: Hierarchical RCU implementation.
+[    0.144302] rcu: 	RCU event tracing is enabled.
+[    0.144348] rcu: 	RCU restricting CPUs from NR_CPUS=64 to nr_cpu_ids=2.
+[    0.144725] rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+[    0.144787] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.157418] NR_IRQS: 4352, nr_irqs: 440, preallocated irqs: 16
+[    0.174210] Console: colour VGA+ 80x25
+[    0.392196] printk: console [ttyS0] enabled
+[    0.394040] ACPI: Core revision 20210730
+[    0.399862] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns
+[    0.407985] APIC: Switch to symmetric I/O mode setup
+[    0.413951] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[    0.425409] tsc: Marking TSC unstable due to TSCs unsynchronized
+[    0.427650] Calibrating delay loop (skipped), value calculated using timer frequency.. 7585.20 BogoMIPS (lpj=3792604)
+[    0.432362] process: using AMD E400 aware idle routine
+[    0.432558] Last level iTLB entries: 4KB 512, 2MB 255, 4MB 127
+[    0.433399] Last level dTLB entries: 4KB 512, 2MB 255, 4MB 127, 1GB 0
+[    0.434853] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[    0.435570] Spectre V2 : Mitigation: Retpolines
+[    0.436362] Spectre V2 : Spectre v2 / SpectreRSB mitigation: Filling RSB on context switch
+[    0.437443] Spectre V2 : Spectre v2 / SpectreRSB : Filling RSB on VMEXIT
+[    0.439362] x86/fpu: x87 FPU will use FXSAVE
+[    0.503362] Freeing SMP alternatives memory: 44K
+[    0.504573] pid_max: default: 32768 minimum: 301
+[    0.507416] LSM: Security Framework initializing
+[    0.510362] SELinux:  Initializing.
+[    0.515464] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.516524] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.610362] smpboot: CPU0: AMD QEMU Virtual CPU version 2.5+ (family: 0xf, model: 0x6b, stepping: 0x1)
+[    0.616077] Performance Events: PMU not available due to virtualization, using software events only.
+[    0.617423] signal: max sigframe size: 1440
+[    0.618610] rcu: Hierarchical SRCU implementation.
+[    0.622362] smp: Bringing up secondary CPUs ...
+[    0.625748] x86: Booting SMP configuration:
+[    0.626456] .... node  #0, CPUs:      #1
+[    0.252368] calibrate_delay_direct() dropping max bogoMips estimate 1 = 6551668
+[    0.699615] smp: Brought up 1 node, 2 CPUs
+[    0.700512] smpboot: Max logical packages: 1
+[    0.701436] smpboot: Total of 2 processors activated (19258.52 BogoMIPS)
+[    0.714132] devtmpfs: initialized
+[    0.719654] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+[    0.720659] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.725362] PM: RTC time: 09:32:53, date: 2026-12-21
+[    0.728509] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.732988] audit: initializing netlink subsys (disabled)
+[    0.734213] audit: type=2000 audit(1797845572.316:1): state=initialized audit_enabled=0 res=1
+[    0.735362] thermal_sys: Registered thermal governor 'step_wise'
+[    0.735362] thermal_sys: Registered thermal governor 'user_space'
+[    0.738457] cpuidle: using governor menu
+[    0.741609] ACPI: bus type PCI registered
+[    0.744753] PCI: Using configuration type 1 for base access
+[    0.747668] mtrr: your CPUs had inconsistent fixed MTRR settings
+[    0.748384] mtrr: your CPUs had inconsistent variable MTRR settings
+[    0.749414] mtrr: your CPUs had inconsistent MTRRdefType settings
+[    0.750383] mtrr: probably your BIOS does not setup all CPUs.
+[    0.751397] mtrr: corrected configuration.
+[    0.761362] kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+[    0.764047] HugeTLB registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.767295] cryptomgr_test (28) used greatest stack depth: 15736 bytes left
+[    0.768414] cryptomgr_test (29) used greatest stack depth: 15672 bytes left
+[    0.773469] cryptomgr_test (45) used greatest stack depth: 15496 bytes left
+[    0.777942] ACPI: Added _OSI(Module Device)
+[    0.778405] ACPI: Added _OSI(Processor Device)
+[    0.779362] ACPI: Added _OSI(3.0 _SCP Extensions)
+[    0.780706] ACPI: Added _OSI(Processor Aggregator Device)
+[    0.781454] ACPI: Added _OSI(Linux-Dell-Video)
+[    0.782399] ACPI: Added _OSI(Linux-Lenovo-NV-HDMI-Audio)
+[    0.784394] ACPI: Added _OSI(Linux-HPI-Hybrid-Graphics)
+[    0.795911] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[    0.805984] ACPI: Interpreter enabled
+[    0.807192] ACPI: PM: (supports S0 S3 S4 S5)
+[    0.807434] ACPI: Using IOAPIC for interrupt routing
+[    0.809678] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[    0.811362] ACPI: Enabled 2 GPEs in block 00 to 0F
+[    0.831741] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+[    0.832785] acpi PNP0A03:00: _OSC: OS supports [ASPM ClockPM Segments MSI HPX-Type3]
+[    0.834278] acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended PCI configuration space under this bridge.
+[    0.837362] PCI host bridge to bus 0000:00
+[    0.838432] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[    0.839393] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[    0.841370] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[    0.842389] pci_bus 0000:00: root bus resource [mem 0x40000000-0xfebfffff window]
+[    0.843405] pci_bus 0000:00: root bus resource [mem 0x100000000-0x17fffffff window]
+[    0.844564] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.847126] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000
+[    0.851073] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100
+[    0.853192] pci 0000:00:01.1: [8086:7010] type 00 class 0x010180
+[    0.856218] pci 0000:00:01.1: reg 0x20: [io  0xc0a0-0xc0af]
+[    0.857108] pci 0000:00:01.1: legacy IDE quirk: reg 0x10: [io  0x01f0-0x01f7]
+[    0.857407] pci 0000:00:01.1: legacy IDE quirk: reg 0x14: [io  0x03f6]
+[    0.858464] pci 0000:00:01.1: legacy IDE quirk: reg 0x18: [io  0x0170-0x0177]
+[    0.860400] pci 0000:00:01.1: legacy IDE quirk: reg 0x1c: [io  0x0376]
+[    0.862908] pci 0000:00:01.3: [8086:7113] type 00 class 0x068000
+[    0.863757] pci 0000:00:01.3: quirk: [io  0x0600-0x063f] claimed by PIIX4 ACPI
+[    0.864413] pci 0000:00:01.3: quirk: [io  0x0700-0x070f] claimed by PIIX4 SMB
+[    0.867204] pci 0000:00:02.0: [1234:1111] type 00 class 0x030000
+[    0.867929] pci 0000:00:02.0: reg 0x10: [mem 0xfd000000-0xfdffffff pref]
+[    0.869447] pci 0000:00:02.0: reg 0x18: [mem 0xfebd0000-0xfebd0fff]
+[    0.873362] pci 0000:00:02.0: reg 0x30: [mem 0xfebc0000-0xfebcffff pref]
+[    0.874668] pci 0000:00:02.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+[    0.876633] pci 0000:00:03.0: [1af4:1000] type 00 class 0x020000
+[    0.878127] pci 0000:00:03.0: reg 0x10: [io  0xc080-0xc09f]
+[    0.879422] pci 0000:00:03.0: reg 0x14: [mem 0xfebd1000-0xfebd1fff]
+[    0.883362] pci 0000:00:03.0: reg 0x20: [mem 0xfe000000-0xfe003fff 64bit pref]
+[    0.884400] pci 0000:00:03.0: reg 0x30: [mem 0xfeb80000-0xfebbffff pref]
+[    0.889630] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000
+[    0.891216] pci 0000:00:04.0: reg 0x10: [io  0xc000-0xc07f]
+[    0.892216] pci 0000:00:04.0: reg 0x14: [mem 0xfebd2000-0xfebd2fff]
+[    0.894446] pci 0000:00:04.0: reg 0x20: [mem 0xfe004000-0xfe007fff 64bit pref]
+[    0.901866] ACPI: PCI: Interrupt link LNKA configured for IRQ 10
+[    0.902624] ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+[    0.904616] ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+[    0.905656] ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+[    0.906712] ACPI: PCI: Interrupt link LNKS configured for IRQ 9
+[    0.909956] iommu: Default domain type: Translated 
+[    0.910411] iommu: DMA domain TLB invalidation policy: lazy mode 
+[    0.913834] pci 0000:00:02.0: vgaarb: setting as boot VGA device
+[    0.914362] pci 0000:00:02.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+[    0.914443] pci 0000:00:02.0: vgaarb: bridge control possible
+[    0.916415] vgaarb: loaded
+[    0.918467] SCSI subsystem initialized
+[    0.919414] libata version 3.00 loaded.
+[    0.919954] ACPI: bus type USB registered
+[    0.919954] usbcore: registered new interface driver usbfs
+[    0.920362] usbcore: registered new interface driver hub
+[    0.920486] usbcore: registered new device driver usb
+[    0.922657] pps_core: LinuxPPS API ver. 1 registered
+[    0.923426] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.924521] PTP clock support registered
+[    0.927270] Advanced Linux Sound Architecture Driver Initialized.
+[    0.933347] NetLabel: Initializing
+[    0.933417] NetLabel:  domain hash size = 128
+[    0.934383] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.936176] NetLabel:  unlabeled traffic allowed by default
+[    0.937691] PCI: Using ACPI for IRQ routing
+[    0.938362] PCI: pci_cache_line_size set to 64 bytes
+[    0.938447] e820: reserve RAM buffer [mem 0x0009fc00-0x0009ffff]
+[    0.938593] e820: reserve RAM buffer [mem 0x3ffdd000-0x3fffffff]
+[    0.939175] hpet: 3 channels of 0 reserved for per-cpu timers
+[    0.939607] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+[    0.940362] hpet0: 3 comparators, 64-bit 100.000000 MHz counter
+[    0.943003] clocksource: Switched to clocksource hpet
+[    0.986240] VFS: Disk quotas dquot_6.6.0
+[    0.988428] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.992446] pnp: PnP ACPI init
+[    0.995634] pnp 00:02: [dma 2]
+[    0.996046] ACPI: IRQ 4 override to edge, high
+[    0.998559] pnp: PnP ACPI: found 6 devices
+[    1.012712] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[    1.016934] NET: Registered PF_INET protocol family
+[    1.019505] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.028219] tcp_listen_portaddr_hash hash table entries: 512 (order: 1, 8192 bytes, linear)
+[    1.031606] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    1.034719] TCP established hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    1.037140] TCP bind hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    1.040373] TCP: Hash tables configured (established 8192 bind 8192)
+[    1.043400] UDP hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    1.045895] UDP-Lite hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    1.049585] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    1.052546] RPC: Registered named UNIX socket transport module.
+[    1.056321] RPC: Registered udp transport module.
+[    1.057176] RPC: Registered tcp transport module.
+[    1.059024] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    1.063623] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+[    1.065742] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+[    1.067722] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+[    1.069922] pci_bus 0000:00: resource 7 [mem 0x40000000-0xfebfffff window]
+[    1.072519] pci_bus 0000:00: resource 8 [mem 0x100000000-0x17fffffff window]
+[    1.075281] pci 0000:00:01.0: PIIX3: Enabling Passive Release
+[    1.078121] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+[    1.080606] pci 0000:00:01.0: Activating ISA DMA hang workarounds
+[    1.083024] PCI: CLS 0 bytes, default 64
+[    1.347478] Initialise system trusted keyrings
+[    1.350975] workingset: timestamp_bits=56 max_order=18 bucket_order=0
+[    1.363908] NFS: Registering the id_resolver key type
+[    1.365911] Key type id_resolver registered
+[    1.367214] Key type id_legacy registered
+[    1.369578] 9p: Installing v9fs 9p2000 file system support
+[    1.391112] Key type asymmetric registered
+[    1.392857] Asymmetric key parser 'x509' registered
+[    1.393719] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    1.396998] io scheduler mq-deadline registered
+[    1.397846] io scheduler kyber registered
+[    1.403299] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+[    1.408716] ACPI: button: Power Button [PWRF]
+[    1.419935] ACPI: \_SB_.LNKC: Enabled at IRQ 11
+[    1.427697] ACPI: \_SB_.LNKD: Enabled at IRQ 10
+[    1.430945] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    1.434865] 00:04: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    1.441013] Non-volatile memory driver v1.3
+[    1.442636] Linux agpgart interface v0.103
+[    1.462148] loop: module loaded
+[    1.472049] virtio_blk virtio1: [vda] 8388608 512-byte logical blocks (4.29 GB/4.00 GiB)
+[    1.487472] ata_piix 0000:00:01.1: version 2.13
+[    1.494378] scsi host0: ata_piix
+[    1.497298] scsi host1: ata_piix
+[    1.498687] ata1: PATA max MWDMA2 cmd 0x1f0 ctl 0x3f6 bmdma 0xc0a0 irq 14
+[    1.500674] ata2: PATA max MWDMA2 cmd 0x170 ctl 0x376 bmdma 0xc0a8 irq 15
+[    1.511345] e100: Intel(R) PRO/100 Network Driver
+[    1.513169] e100: Copyright(c) 1999-2006 Intel Corporation
+[    1.515000] e1000: Intel(R) PRO/1000 Network Driver
+[    1.516449] e1000: Copyright (c) 1999-2006 Intel Corporation.
+[    1.518343] e1000e: Intel(R) PRO/1000 Network Driver
+[    1.519856] e1000e: Copyright(c) 1999 - 2015 Intel Corporation.
+[    1.522353] sky2: driver version 1.30
+[    1.525071] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    1.527253] ehci-pci: EHCI PCI platform driver
+[    1.528145] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[    1.530469] ohci-pci: OHCI PCI platform driver
+[    1.531398] uhci_hcd: USB Universal Host Controller Interface driver
+[    1.532983] usbcore: registered new interface driver usblp
+[    1.533607] usbcore: registered new interface driver usb-storage
+[    1.535825] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+[    1.541383] serio: i8042 KBD port at 0x60,0x64 irq 1
+[    1.543200] serio: i8042 AUX port at 0x60,0x64 irq 12
+[    1.547958] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input1
+[    1.550649] rtc_cmos 00:05: RTC can wake from S4
+[    1.555697] rtc_cmos 00:05: registered as rtc0
+[    1.558041] rtc_cmos 00:05: alarms up to one day, y3k, 242 bytes nvram, hpet irqs
+[    1.560574] device-mapper: ioctl: 4.45.0-ioctl (2021-03-22) initialised: dm-devel@redhat.com
+[    1.563019] hid: raw HID events driver (C) Jiri Kosina
+[    1.565401] usbcore: registered new interface driver usbhid
+[    1.567132] usbhid: USB HID core driver
+[    1.575825] Initializing XFRM netlink socket
+[    1.578387] NET: Registered PF_INET6 protocol family
+[    1.585726] Segment Routing with IPv6
+[    1.588002] In-situ OAM (IOAM) with IPv6
+[    1.590458] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    1.593883] NET: Registered PF_PACKET protocol family
+[    1.597429] 9pnet: Installing 9P2000 support
+[    1.599158] Key type dns_resolver registered
+[    1.601825] IPI shorthand broadcast: enabled
+[    1.605063] registered taskstats version 1
+[    1.605976] Loading compiled-in X.509 certificates
+[    1.612169] PM:   Magic number: 6:48:526
+[    1.614110] printk: console [netcon0] enabled
+[    1.614556] netconsole: network logging started
+[    1.619686] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    1.633954] kworker/u4:1 (72) used greatest stack depth: 14776 bytes left
+[    1.643736] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    1.646476] cfg80211: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    1.650424] platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+[    1.650508] Unstable clock detected, switching default tracing clock to "global"
+               If you want to keep using the local clock, then add:
+                 "trace_clock=local"
+               on the kernel command line
+[    1.653448] cfg80211: failed to load regulatory.db
+[    1.665437] clk: Disabling unused clocks
+[    1.667427] ALSA device list:
+[    1.668153]   No soundcards found.
+[    1.670197] ata2.00: ATAPI: QEMU DVD-ROM, 2.5+, max UDMA/100
+[    1.680248] scsi 1:0:0:0: CD-ROM            QEMU     QEMU DVD-ROM     2.5+ PQ: 0 ANSI: 5
+[    1.707061] sr 1:0:0:0: [sr0] scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray
+[    1.709490] cdrom: Uniform CD-ROM driver Revision: 3.20
+[    1.733466] sr 1:0:0:0: Attached scsi CD-ROM sr0
+[    1.735213] sr 1:0:0:0: Attached scsi generic sg0 type 5
+[    2.180142] input: ImExPS/2 Generic Explorer Mouse as /devices/platform/i8042/serio1/input/input3
+[    2.184958] md: Waiting for all devices to be available before autodetect
+[    2.187234] md: If you don't use raid, use raid=noautodetect
+[    2.189256] md: Autodetecting RAID arrays.
+[    2.190092] md: autorun ...
+[    2.191529] md: ... autorun DONE.
+[    2.927485] EXT4-fs (vda): recovery complete
+[    2.933566] EXT4-fs (vda): mounted filesystem with ordered data mode. Opts: (null). Quota mode: none.
+[    2.937041] VFS: Mounted root (ext4 filesystem) on device 253:0.
+[    2.946569] devtmpfs: mounted
+[    3.004022] Freeing unused kernel image (initmem) memory: 1492K
+[    3.006703] Write protecting the kernel read-only data: 24576k
+[    3.010758] Freeing unused kernel image (text/rodata gap) memory: 2032K
+[    3.014224] Freeing unused kernel image (rodata/data gap) memory: 1232K
+[    3.017306] Run /sbin/init as init process
+[    3.019054]   with arguments:
+[    3.019083]     /sbin/init
+[    3.019097]   with environment:
+[    3.019110]     HOME=/
+[    3.019115]     TERM=linux
+[    3.656020] systemd[1]: systemd 255.4-1ubuntu8 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[    3.668140] systemd[1]: Detected virtualization qemu.
+[    3.670386] systemd[1]: Detected architecture x86-64.
+[    3.691004] systemd[1]: Hostname set to <uetsys>.
+[    3.954501] systemd-hiberna (88) used greatest stack depth: 14000 bytes left
+[    4.009536] sshd-socket-gen (83) used greatest stack depth: 13992 bytes left
+[    4.027266] systemd-sysv-ge (93) used greatest stack depth: 13432 bytes left
+[    4.960930] systemd[1]: Queued start job for default target graphical.target.
+[    4.984764] systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+[    4.995885] systemd[1]: Created slice system-serial\x2dgetty.slice - Slice /system/serial-getty.
+[    5.006124] systemd[1]: Created slice user.slice - User and Session Slice.
+[    5.012393] systemd[1]: Started systemd-ask-password-console.path - Dispatch Password Requests to Console Directory Watch.
+[    5.021343] systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+[    5.034073] systemd[1]: Set up automount proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point.
+[    5.044608] systemd[1]: Expecting device dev-ttyS0.device - /dev/ttyS0...
+[    5.049432] systemd[1]: Reached target cryptsetup.target - Local Encrypted Volumes.
+[    5.056218] systemd[1]: Reached target integritysetup.target - Local Integrity Protected Volumes.
+[    5.062900] systemd[1]: Reached target paths.target - Path Units.
+[    5.066311] systemd[1]: Reached target remote-fs.target - Remote File Systems.
+[    5.073265] systemd[1]: Reached target slices.target - Slice Units.
+[    5.077131] systemd[1]: Reached target swap.target - Swaps.
+[    5.081342] systemd[1]: Reached target veritysetup.target - Local Verity Protected Volumes.
+[    5.093114] systemd[1]: Listening on syslog.socket - Syslog Socket.
+[    5.098517] systemd[1]: Listening on systemd-initctl.socket - initctl Compatibility Named Pipe.
+[    5.108574] systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+[    5.116769] systemd[1]: Listening on systemd-journald.socket - Journal Socket.
+[    5.125453] systemd[1]: Listening on systemd-networkd.socket - Network Service Netlink Socket.
+[    5.133238] systemd[1]: systemd-pcrextend.socket - TPM2 PCR Extension (Varlink) was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+[    5.140932] systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+[    5.148747] systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[    5.173931] systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+[    5.184788] systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+[    5.212454] systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+[    5.232736] systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+[    5.274269] systemd[1]: Starting keyboard-setup.service - Set the console keyboard layout...
+[    5.289880] hrtimer: interrupt took 2648700 ns
+[    5.300045] systemd[1]: kmod-static-nodes.service - Create List of Static Device Nodes was skipped because of an unmet condition check (ConditionFileNotEmpty=/lib/modules/5.15.163-edu/modules.devname).
+[    5.345581] systemd[1]: Starting modprobe@configfs.service - Load Kernel Module configfs...
+[    5.393063] systemd[1]: Starting modprobe@dm_mod.service - Load Kernel Module dm_mod...
+[    5.429068] systemd[1]: Starting modprobe@drm.service - Load Kernel Module drm...
+[    5.458199] systemd[1]: Starting modprobe@efi_pstore.service - Load Kernel Module efi_pstore...
+[    5.512250] systemd[1]: Starting modprobe@fuse.service - Load Kernel Module fuse...
+[    5.531485] systemd[1]: Starting modprobe@loop.service - Load Kernel Module loop...
+[    5.550489] systemd[1]: netplan-ovs-cleanup.service - OpenVSwitch configuration for cleanup was skipped because of an unmet condition check (ConditionFileIsExecutable=/usr/bin/ovs-vsctl).
+[    5.577234] systemd[1]: systemd-journald.service: unit configures an IP firewall, but the local system does not support BPF/cgroup firewalling.
+[    5.590257] systemd[1]: systemd-journald.service: (This warning is only shown for the first unit using IP firewalling.)
+[    5.614665] systemd[1]: Starting systemd-journald.service - Journal Service...
+[    5.651376] systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+[    5.669066] systemd[1]: systemd-pcrmachine.service - TPM2 PCR Machine ID Measurement was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+[    5.696096] systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+[    5.735101] systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+[    5.763473] systemd[1]: systemd-tpm2-setup-early.service - TPM2 SRK Setup (Early) was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+[    5.804108] systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+[    5.856145] systemd[1]: Mounted dev-hugepages.mount - Huge Pages File System.
+[    5.873190] systemd[1]: Mounted dev-mqueue.mount - POSIX Message Queue File System.
+[    5.888033] systemd[1]: Mounted sys-kernel-debug.mount - Kernel Debug File System.
+[    5.918327] systemd[1]: Mounted sys-kernel-tracing.mount - Kernel Trace File System.
+[    5.955938] systemd[1]: modprobe@configfs.service: Deactivated successfully.
+[    5.972491] systemd-journald[112]: Collecting audit messages is disabled.
+[    5.987578] systemd[1]: Finished modprobe@configfs.service - Load Kernel Module configfs.
+[    6.038049] systemd[1]: modprobe@dm_mod.service: Deactivated successfully.
+[    6.055794] systemd[1]: Finished modprobe@dm_mod.service - Load Kernel Module dm_mod.
+[    6.070642] systemd[1]: modprobe@drm.service: Deactivated successfully.
+[    6.080611] systemd[1]: Finished modprobe@drm.service - Load Kernel Module drm.
+[    6.095472] systemd[1]: modprobe@efi_pstore.service: Deactivated successfully.
+[    6.112267] systemd[1]: Finished modprobe@efi_pstore.service - Load Kernel Module efi_pstore.
+[    6.125442] systemd[1]: modprobe@fuse.service: Deactivated successfully.
+[    6.137168] systemd[1]: Finished modprobe@fuse.service - Load Kernel Module fuse.
+[    6.155431] systemd[1]: modprobe@loop.service: Deactivated successfully.
+[    6.173669] systemd[1]: Finished modprobe@loop.service - Load Kernel Module loop.
+[    6.186879] systemd[1]: Finished systemd-modules-load.service - Load Kernel Modules.
+[    6.207917] systemd[1]: Finished systemd-remount-fs.service - Remount Root and Kernel File Systems.
+[    6.236147] systemd[1]: Finished systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully.
+[    6.252852] systemd[1]: sys-fs-fuse-connections.mount - FUSE Control File System was skipped because of an unmet condition check (ConditionPathExists=/sys/fs/fuse/connections).
+[    6.272073] systemd[1]: sys-kernel-config.mount - Kernel Configuration File System was skipped because of an unmet condition check (ConditionPathExists=/sys/kernel/config).
+[    6.289161] systemd[1]: systemd-hwdb-update.service - Rebuild Hardware Database was skipped because of an unmet condition check (ConditionNeedsUpdate=/etc).
+[    6.303183] systemd[1]: systemd-pstore.service - Platform Persistent Storage Archival was skipped because of an unmet condition check (ConditionDirectoryNotEmpty=/sys/fs/pstore).
+[    6.328238] systemd[1]: Starting systemd-random-seed.service - Load/Save OS Random Seed...
+[    6.345281] systemd[1]: systemd-repart.service - Repartition Root Disk was skipped because no trigger condition checks were met.
+[    6.373071] systemd[1]: Starting systemd-sysctl.service - Apply Kernel Variables...
+[    6.388488] systemd[1]: systemd-sysusers.service - Create System Users was skipped because no trigger condition checks were met.
+[    6.423105] systemd[1]: Starting systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev...
+[    6.456832] systemd[1]: systemd-tpm2-setup.service - TPM2 SRK Setup was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+[    6.568961] systemd[1]: Finished keyboard-setup.service - Set the console keyboard layout.
+[    6.577220] systemd[1]: Started systemd-journald.service - Journal Service.
+[    7.072044] systemd-journald[112]: Received client request to flush runtime journal.
+[    7.159690] systemd-journald[112]: /var/log/journal/a4c680b8d48843b68f1b1f9ad05073f6/system.journal: Journal file uses a different sequence number ID, rotating.
+[    7.159824] systemd-journald[112]: Rotating system journal.
+[    7.354109] random: crng init done
+[    8.346348] virtio_net virtio0 enp0s3: renamed from eth0
+[   11.465458] e2scrub_all (191) used greatest stack depth: 13192 bytes left
+[   26.891415] systemd-journald[112]: /var/log/journal/a4c680b8d48843b68f1b1f9ad05073f6/user-1000.journal: Journal file uses a different sequence number ID, rotating.
+[ 2904.850713] sbpipe: loading out-of-tree module taints kernel.
+[ 2904.873551] sbpipe: registered major=248 count=2 capacity=4096
+[ 3064.050478] sbpipe: opened minor=0
+[ 3064.053303] sbpipe: opened minor=1
+[ 3064.055822] sbpipe: released minor=0
+[ 3064.055924] sbpipe: opened minor=0
+[ 3064.056231] sbpipe: released minor=0
+[ 3064.056267] sbpipe: released minor=1
+[ 3088.160520] sbpipe: opened minor=0
+[ 3088.160673] sbpipe: released minor=0
+[ 3088.161677] sbpipe: opened minor=0
+[ 3088.161754] sbpipe: released minor=0
+[ 3088.163364] sbpipe: opened minor=0
+[ 3088.163997] sbpipe: opened minor=0
+[ 3088.164068] sbpipe: opened minor=0
+[ 3088.167998] sbpipe: opened minor=0
+[ 3088.169123] sbpipe: opened minor=0
+[ 3088.171254] sbpipe: released minor=0
+[ 3088.172617] sbpipe: released minor=0
+[ 3088.172919] sbpipe: opened minor=0
+[ 3282.311207] kworker/dying (367) used greatest stack depth: 12984 bytes left
+[ 4105.691262] sbpipe: released minor=0
+[ 4105.691315] sbpipe: released minor=0
+[ 4105.691321] sbpipe: released minor=0
+[ 4105.691324] sbpipe: released minor=0
+[ 4110.448940] sbpipe: opened minor=0
+[ 4110.450001] sbpipe: opened minor=0
+[ 4110.450087] sbpipe: opened minor=0
+[ 4110.450087] sbpipe: opened minor=0
+[ 4110.450087] sbpipe: opened minor=0
+[ 4110.450087] sbpipe: released minor=0
+[ 4110.450087] sbpipe: opened minor=0
+[ 4110.450087] sbpipe: released minor=0
+[ 4110.450087] sbpipe: released minor=0
+[ 4110.454199] sbpipe: opened minor=0
+[ 4110.454394] sbpipe: released minor=0
+[ 4110.457624] sbpipe: opened minor=0
+[ 4152.535244] sbpipe: released minor=0
+[ 4152.535318] sbpipe: released minor=0
+[ 4152.535326] sbpipe: released minor=0
+[ 4152.535332] sbpipe: released minor=0
+[ 4176.145698] sbpipe: module removed
+[ 4176.292560] sbpipe: registered major=248 count=2 capacity=64
+[ 4222.278572] sbpipe: opened minor=0
+[ 4222.280708] sbpipe: released minor=0
+[ 4222.287600] sbpipe: opened minor=0
+[ 4222.289474] sbpipe: released minor=0
+[ 4222.299292] sbpipe: opened minor=0
+[ 4222.299292] sbpipe: released minor=0
+[ 4233.879602] sbpipe: opened minor=0
+[ 4233.879642] sbpipe: released minor=0
+[ 4236.764984] sbpipe: opened minor=0
+[ 4236.765299] sbpipe: released minor=0
+[ 4240.226373] sbpipe: opened minor=0
+[ 4240.226491] sbpipe: released minor=0
+[ 4274.057108] sbpipe: opened minor=1
+[ 4274.057235] sbpipe: released minor=1
+[ 4281.059429] sbpipe: opened minor=0
+[ 4281.059554] sbpipe: released minor=0
+[ 4288.455005] sbpipe: opened minor=1
+[ 4288.455005] sbpipe: released minor=1
+[ 4305.681269] sbpipe: opened minor=1
+[ 4305.681464] sbpipe: released minor=1
+[ 4434.530727] sbpipe: opened minor=0
+[ 4434.530848] sbpipe: released minor=0
+[ 4439.173062] sbpipe: opened minor=0
+[ 4439.173266] sbpipe: released minor=0
+[ 4453.359466] sbpipe: opened minor=0
+[ 4453.359466] sbpipe: released minor=0
+[ 4465.540114] sbpipe: opened minor=0
+[ 4465.540319] sbpipe: released minor=0
+[ 4534.755659] sbpipe: opened minor=0
+[ 4534.758583] sbpipe: released minor=0
+[ 4538.923130] sbpipe: opened minor=0
+[ 4538.925032] sbpipe: released minor=0
+[ 4550.847806] sbpipe: opened minor=0
+[ 4550.851092] sbpipe: released minor=0
+[ 4557.336388] sbpipe: opened minor=0
+[ 4557.336637] sbpipe: released minor=0
+[ 4575.443770] sbpipe: opened minor=0
+[ 4575.443974] sbpipe: released minor=0
+[ 4584.655692] sbpipe: opened minor=0
+[ 4584.656273] sbpipe: released minor=0
+[ 4594.542754] sbpipe: opened minor=0
+[ 4594.543092] sbpipe: released minor=0
+[ 4598.075103] sbpipe: opened minor=0
+[ 4598.075932] sbpipe: released minor=0
+[ 4663.629575] sbpipe: opened minor=0
+[ 4666.525488] sbpipe: opened minor=0
+[ 4666.530520] sbpipe: released minor=0
+[ 4666.543218] sbpipe: opened minor=0
+[ 4666.545656] sbpipe: released minor=0
+[ 4666.547699] sbpipe: released minor=0
+[ 4696.949471] sbpipe: opened minor=0
+[ 4701.839216] sbpipe: opened minor=0
+[ 4701.840951] sbpipe: released minor=0
+[ 4701.844043] sbpipe: released minor=0
+[ 4701.854817] sbpipe: opened minor=0
+[ 4701.857961] sbpipe: released minor=0
+[ 4724.775909] sbpipe: opened minor=0
+[ 4728.382867] sbpipe: opened minor=0
+[ 4728.383238] sbpipe: released minor=0
+[ 4728.383866] sbpipe: released minor=0
+[ 4728.394106] sbpipe: opened minor=0
+[ 4728.394978] sbpipe: released minor=0
+[ 4884.673893] sbpipe: opened minor=0
+[ 4884.675456] sbpipe: released minor=0
+[ 5092.724717] sbpipe: opened minor=0
+[ 5092.736121] sbpipe: opened minor=0
+[ 5093.742385] sbpipe: released minor=0
+[ 5093.747646] sbpipe: released minor=0
+[ 5106.407146] sbpipe: opened minor=0
+[ 5141.298319] sbpipe: released minor=0
+[ 5302.290499] sbpipe: opened minor=0
+[ 5302.302638] sbpipe: opened minor=0
+[ 5303.303083] sbpipe: released minor=0
+[ 5303.305548] sbpipe: released minor=0
+[66777.968723] sbpipe: opened minor=0
+[66777.970546] sbpipe: released minor=0
+[68236.902575] sbpipe: opened minor=0
+[68260.954929] sbpipe: released minor=0
+[68267.503237] sbpipe: module removed
+[68589.380222] kworker/dying (9) used greatest stack depth: 12800 bytes left
+[69323.693359] sbpipe-test[1798009998]: [TC01-TC02-TC04-TC07-TC10-TC13] begin
+[69323.823654] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[69323.823998] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[69324.036978] sbpipe: opened minor=0
+[69324.038590] sbpipe: opened minor=1
+[69324.039233] sbpipe: released minor=0
+[69324.039326] sbpipe: opened minor=0
+[69324.039402] sbpipe: released minor=0
+[69324.039417] sbpipe: released minor=1
+[69324.091181] sbpipe-test[1798009998]: [TC01-TC02-TC04-TC07-TC10-TC13] end (rc=0)
+[69324.153389] sbpipe-test[1798009998]: [TC03] begin
+[69324.214170] sbpipe: unregistered 2 device(s)
+[69324.289593] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[69324.289831] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[69324.481405] sbpipe: opened minor=0
+[69324.481769] sbpipe: released minor=0
+[69326.484395] sbpipe: opened minor=0
+[69326.486700] sbpipe: released minor=0
+[69326.535399] sbpipe-test[1798009998]: [TC03] end (rc=1)
+[69326.597458] sbpipe-test[1798009998]: [TC05] begin
+[69326.656764] sbpipe: unregistered 2 device(s)
+[69326.723983] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[69326.724897] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[69327.296770] sbpipe: opened minor=0
+[69329.314482] sbpipe: opened minor=0
+[69329.315025] sbpipe: released minor=0
+[69329.315462] sbpipe: released minor=0
+[69329.323037] sbpipe: opened minor=0
+[69329.324711] sbpipe: released minor=0
+[69329.436307] sbpipe-test[1798009998]: [TC05] end (rc=1)
+[69329.500379] sbpipe-test[1798009998]: [TC08] begin
+[69329.557244] sbpipe: unregistered 2 device(s)
+[69329.630717] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[69329.630717] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[69329.857589] sbpipe: opened minor=0
+[69329.857602] sbpipe: released minor=0
+[69329.923354] sbpipe-test[1798009998]: [TC08] end (rc=0)
+[69329.983593] sbpipe-test[1798009998]: [TC09] begin
+[69330.044197] sbpipe: unregistered 2 device(s)
+[69330.110284] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[69330.111857] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[69330.252687] sbpipe: opened minor=0
+[69330.259656] sbpipe: opened minor=0
+[69335.260471] sbpipe: released minor=0
+[69335.260863] sbpipe: released minor=0
+[69335.315976] sbpipe-test[1798009998]: [TC09] end (rc=1)
+[69335.378693] sbpipe-test[1798009998]: [TC14] begin
+[69335.451127] sbpipe: unregistered 2 device(s)
+[69335.540374] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[69335.540684] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[69335.686407] sbpipe: opened minor=0
+[69335.747646] sbpipe: released minor=0
+[69335.798878] sbpipe-test[1798009998]: [TC14] end (rc=0)
+[69335.860533] sbpipe-test[1798009998]: [TC06-TC16-TC17] begin
+[69335.922511] sbpipe: unregistered 2 device(s)
+[69335.989582] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=4096)
+[69335.989870] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=4096)
+[69336.149059] sbpipe: opened minor=0
+[69336.149412] sbpipe: released minor=0
+[69336.149410] sbpipe: opened minor=0
+[69336.149410] sbpipe: opened minor=0
+[69336.149410] sbpipe: opened minor=0
+[69336.149410] sbpipe: opened minor=0
+[69336.149412] sbpipe: opened minor=0
+[69336.149412] sbpipe: opened minor=0
+[69336.149412] sbpipe: opened minor=0
+[69396.150562] sbpipe: released minor=0
+[69396.150738] sbpipe: released minor=0
+[69396.150945] sbpipe: released minor=0
+[69396.150956] sbpipe: released minor=0
+[69396.152910] sbpipe: released minor=0
+[69396.153856] sbpipe: released minor=0
+[69396.157334] sbpipe: released minor=0
+[69396.221798] sbpipe-test[1798009998]: [TC06-TC16-TC17] end (rc=0)
+[69396.278773] sbpipe-test[1798009998]: [TC15] begin
+[69396.337717] sbpipe: unregistered 2 device(s)
+[69396.430356] sbpipe-test[1798009998]: [TC15] end (rc=0)
+[69712.880431] sbpipe-test[1798010390]: [TC01-TC02-TC04-TC07-TC10-TC13] begin
+[69713.016546] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[69713.016743] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[69713.216436] sbpipe: opened minor=0
+[69713.217023] sbpipe: opened minor=1
+[69713.217443] sbpipe: released minor=0
+[69713.217657] sbpipe: opened minor=0
+[69713.217734] sbpipe: released minor=0
+[69713.217749] sbpipe: released minor=1
+[69713.293034] sbpipe-test[1798010390]: [TC01-TC02-TC04-TC07-TC10-TC13] end (rc=0)
+[69713.378201] sbpipe-test[1798010390]: [TC03] begin
+[69713.448728] sbpipe: unregistered 2 device(s)
+[69713.536140] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[69713.538604] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[69713.708388] sbpipe: opened minor=0
+[69713.714779] sbpipe: opened minor=0
+[69715.720887] sbpipe: released minor=0
+[69715.721301] sbpipe: released minor=0
+[69715.787607] sbpipe-test[1798010390]: [TC03] end (rc=0)
+[69715.851122] sbpipe-test[1798010390]: [TC05] begin
+[69715.916190] sbpipe: unregistered 2 device(s)
+[69715.997067] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[69715.998652] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[69716.414857] sbpipe: opened minor=0
+[69718.433391] sbpipe: opened minor=0
+[69718.433391] sbpipe: released minor=0
+[69718.434655] sbpipe: released minor=0
+[69718.439435] sbpipe: opened minor=0
+[69718.442456] sbpipe: released minor=0
+[69718.541311] sbpipe-test[1798010390]: [TC05] end (rc=0)
+[69718.618420] sbpipe-test[1798010390]: [TC08] begin
+[69718.685317] sbpipe: unregistered 2 device(s)
+[69718.759347] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[69718.759347] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[69719.032108] sbpipe: opened minor=0
+[69719.032666] sbpipe: released minor=0
+[69719.097354] sbpipe-test[1798010390]: [TC08] end (rc=0)
+[69719.156449] sbpipe-test[1798010390]: [TC09] begin
+[69719.213586] sbpipe: unregistered 2 device(s)
+[69719.292378] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[69719.292445] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[69719.435863] sbpipe: opened minor=0
+[69719.444646] sbpipe: opened minor=0
+[70423.449432] sbpipe-test[1798011101]: [TC01-TC02-TC04-TC07-TC10-TC13] begin
+[70423.652995] sbpipe-test[1798011101]: [TC01-TC02-TC04-TC07-TC10-TC13] end (rc=1)
+[70423.721373] sbpipe-test[1798011101]: [TC03] begin
+[70423.898150] sbpipe-test[1798011101]: [TC03] end (rc=1)
+[70423.959613] sbpipe-test[1798011101]: [TC05] begin
+[70424.149188] sbpipe-test[1798011101]: [TC05] end (rc=1)
+[70424.211222] sbpipe-test[1798011101]: [TC08] begin
+[70424.384208] sbpipe-test[1798011101]: [TC08] end (rc=1)
+[70424.463860] sbpipe-test[1798011101]: [TC09] begin
+[70424.646987] sbpipe-test[1798011101]: [TC09] end (rc=1)
+[70424.718053] sbpipe-test[1798011101]: [TC14] begin
+[70424.898321] sbpipe-test[1798011101]: [TC14] end (rc=1)
+[70424.961469] sbpipe-test[1798011101]: [TC06-TC16-TC17] begin
+[70425.137496] sbpipe-test[1798011101]: [TC06-TC16-TC17] end (rc=1)
+[70425.210986] sbpipe-test[1798011101]: [TC15] begin
+[70425.324326] sbpipe-test[1798011101]: [TC15] end (rc=1)
+[70466.902665] sbpipe: released minor=0
+[70466.902720] sbpipe: released minor=0
+[70466.953654] sbpipe: unregistered 2 device(s)
+[70467.219448] sbpipe-test[1798011144]: [TC01-TC02-TC04-TC07-TC10-TC13] begin
+[70467.340376] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70467.340646] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70467.510893] sbpipe: opened minor=0
+[70467.510893] sbpipe: opened minor=1
+[70467.513399] sbpipe: released minor=0
+[70467.513575] sbpipe: opened minor=0
+[70467.513669] sbpipe: released minor=0
+[70467.513690] sbpipe: released minor=1
+[70467.563748] sbpipe-test[1798011144]: [TC01-TC02-TC04-TC07-TC10-TC13] end (rc=0)
+[70467.625249] sbpipe-test[1798011144]: [TC03] begin
+[70467.685623] sbpipe: unregistered 2 device(s)
+[70467.753506] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70467.753732] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70467.929280] sbpipe: opened minor=0
+[70467.937849] sbpipe: opened minor=0
+[70469.941397] sbpipe: released minor=0
+[70469.941606] sbpipe: released minor=0
+[70470.000042] sbpipe-test[1798011144]: [TC03] end (rc=0)
+[70470.058560] sbpipe-test[1798011144]: [TC05] begin
+[70470.119081] sbpipe: unregistered 2 device(s)
+[70470.192150] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70470.192384] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70470.549911] sbpipe: opened minor=0
+[70472.569095] sbpipe: opened minor=0
+[70472.571667] sbpipe: released minor=0
+[70472.573451] sbpipe: released minor=0
+[70472.581402] sbpipe: opened minor=0
+[70472.581436] sbpipe: released minor=0
+[70472.692072] sbpipe-test[1798011144]: [TC05] end (rc=0)
+[70472.757049] sbpipe-test[1798011144]: [TC08] begin
+[70472.850017] sbpipe: unregistered 2 device(s)
+[70472.924764] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70472.925143] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70473.154200] sbpipe: opened minor=0
+[70473.154446] sbpipe: released minor=0
+[70473.216441] sbpipe-test[1798011144]: [TC08] end (rc=0)
+[70473.274441] sbpipe-test[1798011144]: [TC09] begin
+[70473.332006] sbpipe: unregistered 2 device(s)
+[70473.403856] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70473.404363] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70473.695773] sbpipe: opened minor=0
+[70473.695876] sbpipe: opened minor=0
+[70474.698627] sbpipe: released minor=0
+[70474.698729] sbpipe: released minor=0
+[70474.767670] sbpipe-test[1798011144]: [TC09] end (rc=0)
+[70474.840493] sbpipe-test[1798011144]: [TC14] begin
+[70474.909570] sbpipe: unregistered 2 device(s)
+[70474.980159] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[70474.980351] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[70475.138378] sbpipe: opened minor=0
+[70475.219210] sbpipe: released minor=0
+[70475.283318] sbpipe-test[1798011144]: [TC14] end (rc=0)
+[70475.364708] sbpipe-test[1798011144]: [TC06-TC16-TC17] begin
+[70475.459155] sbpipe: unregistered 2 device(s)
+[70475.554760] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=4096)
+[70475.554807] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=4096)
+[70475.709843] sbpipe: opened minor=0
+[70475.710156] sbpipe: released minor=0
+[70475.710456] sbpipe: opened minor=0
+[70475.711798] sbpipe: opened minor=0
+[70475.711798] sbpipe: released minor=0
+[70475.711798] sbpipe: opened minor=0
+[70475.714121] sbpipe: opened minor=0
+[70475.714309] sbpipe: opened minor=0
+[70475.714704] sbpipe: released minor=0
+[70475.714752] sbpipe: opened minor=0
+[70475.717602] sbpipe: opened minor=0
+[70535.714522] sbpipe: released minor=0
+[70535.714878] sbpipe: released minor=0
+[70535.715148] sbpipe: released minor=0
+[70535.715292] sbpipe: released minor=0
+[70535.717279] sbpipe: released minor=0
+[70535.774775] sbpipe-test[1798011144]: [TC06-TC16-TC17] end (rc=0)
+[70535.836910] sbpipe-test[1798011144]: [TC15] begin
+[70535.892483] sbpipe: unregistered 2 device(s)
+[70535.989053] sbpipe-test[1798011144]: [TC15] end (rc=0)
+[77343.891923] sbpipe-test[1798018018]: [TC01-TC02-TC04-TC07-TC10-TC13] begin
+[77344.033844] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[77344.034271] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[77344.241321] sbpipe: opened minor=0
+[77344.242136] sbpipe: opened minor=1
+[77344.242670] sbpipe: released minor=0
+[77344.242953] sbpipe: opened minor=0
+[77344.243031] sbpipe: released minor=0
+[77344.243048] sbpipe: released minor=1
+[77344.293908] sbpipe-test[1798018018]: [TC01-TC02-TC04-TC07-TC10-TC13] end (rc=0)
+[77344.355242] sbpipe-test[1798018018]: [TC03] begin
+[77344.425319] sbpipe: unregistered 2 device(s)
+[77344.499152] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[77344.499437] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[77344.674993] sbpipe: opened minor=0
+[77344.681863] sbpipe: opened minor=0
+[77346.684715] sbpipe: released minor=0
+[77346.686929] sbpipe: released minor=0
+[77346.755339] sbpipe-test[1798018018]: [TC03] end (rc=0)
+[77346.821462] sbpipe-test[1798018018]: [TC05] begin
+[77346.902225] sbpipe: unregistered 2 device(s)
+[77347.006897] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[77347.013006] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[77347.442479] sbpipe: opened minor=0
+[77349.459721] sbpipe: opened minor=0
+[77349.462635] sbpipe: released minor=0
+[77349.462844] sbpipe: released minor=0
+[77349.469422] sbpipe: opened minor=0
+[77349.469800] sbpipe: released minor=0
+[77349.558136] sbpipe-test[1798018018]: [TC05] end (rc=0)
+[77349.618569] sbpipe-test[1798018018]: [TC08] begin
+[77349.680237] sbpipe: unregistered 2 device(s)
+[77349.759939] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[77349.760184] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[77349.995661] sbpipe: opened minor=0
+[77349.995938] sbpipe: released minor=0
+[77350.058075] sbpipe-test[1798018018]: [TC08] end (rc=0)
+[77350.123444] sbpipe-test[1798018018]: [TC09] begin
+[77350.196362] sbpipe: unregistered 2 device(s)
+[77350.272654] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[77350.272827] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[77350.578387] sbpipe: opened minor=0
+[77350.578763] sbpipe: opened minor=0
+[77351.581992] sbpipe: released minor=0
+[77351.582165] sbpipe: released minor=0
+[77351.649891] sbpipe-test[1798018018]: [TC09] end (rc=0)
+[77351.710992] sbpipe-test[1798018018]: [TC14] begin
+[77351.779100] sbpipe: unregistered 2 device(s)
+[77351.850303] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=64)
+[77351.850557] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=64)
+[77351.992906] sbpipe: opened minor=0
+[77352.049146] sbpipe: released minor=0
+[77352.098947] sbpipe-test[1798018018]: [TC14] end (rc=0)
+[77352.169874] sbpipe-test[1798018018]: [TC06-TC16-TC17] begin
+[77352.247258] sbpipe: unregistered 2 device(s)
+[77352.318423] sbpipe: registered sbpipe0 (major=248, minor=0, capacity=4096)
+[77352.325133] sbpipe: registered sbpipe1 (major=248, minor=1, capacity=4096)
+[77352.486964] sbpipe: opened minor=0
+[77352.487237] sbpipe: released minor=0
+[77352.487320] sbpipe: opened minor=0
+[77352.487320] sbpipe: released minor=0
+[77352.487320] sbpipe: opened minor=0
+[77352.487320] sbpipe: released minor=0
+[77352.487320] sbpipe: opened minor=0
+[77352.487320] sbpipe: opened minor=0
+[77352.489362] sbpipe: opened minor=0
+[77352.489610] sbpipe: opened minor=0
+[77352.492615] sbpipe: opened minor=0
+[77357.774519] sbpipe: released minor=0
+[77357.776329] sbpipe: released minor=0
+[77376.845250] sbpipe: released minor=0
+[77376.845629] sbpipe: released minor=0
+[77376.845662] sbpipe: released minor=0
+[77376.907749] sbpipe-test[1798018018]: [TC06-TC16-TC17] end (rc=1)
+[77376.960923] sbpipe-test[1798018018]: [TC15] begin
+[77377.020722] sbpipe: unregistered 2 device(s)
+[77377.107161] sbpipe-test[1798018018]: [TC15] end (rc=0)

@@ -6,15 +6,7 @@
 *.cmd
 *.symvers
 *.order
-.*.cmd
 .tmp_versions/
-Module.markers
-*.dwo
-*.ur-safe
+.*.swp
 tests/test_basic
 tests/test_concurrent
-.vscode/
-*.swp
-*~
-.DS_Store
-Thumbs.db
